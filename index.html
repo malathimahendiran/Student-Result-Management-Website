@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Result Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Result Management</h1>
+
+    <div class="form-box">
+      <input type="text" id="name" placeholder="Enter Student Name">
+      <input type="text" id="regno" placeholder="Enter Register Number">
+      <input type="number" id="mark1" placeholder="Enter Subject 1 Mark">
+      <input type="number" id="mark2" placeholder="Enter Subject 2 Mark">
+      <input type="number" id="mark3" placeholder="Enter Subject 3 Mark">
+      <button onclick="calculateResult()">Calculate Result</button>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h2>Result</h2>
+      <p><strong>Name:</strong> <span id="studentName"></span></p>
+      <p><strong>Register No:</strong> <span id="studentReg"></span></p>
+      <p><strong>Total:</strong> <span id="totalMarks"></span></p>
+      <p><strong>Average:</strong> <span id="averageMarks"></span></p>
+      <p><strong>Grade:</strong> <span id="grade"></span></p>
+      <p><strong>Status:</strong> <span id="status"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
